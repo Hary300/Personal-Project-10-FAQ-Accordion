@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accordion</title>
+    <link
+      rel="shortcut icon"
+      href="./assets/icons/accordion.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="item">
+      <button class="accordion-btn">
+        1. Apa itu SVG
+        <span
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-6"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4.5 12h15"
+            />
+
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M12 4.5v15"
+              class="vertical-line"
+            />
+          </svg>
+        </span>
+      </button>
+      <p>
+        SVG (Scalable Vector Graphics) adalah format gambar berbasis vektor yang
+        ditulis dengan kode. Artinya, gambar dibentuk dari garis dan koordinat,
+        bukan piksel. Contohnya seperti icon plus yang kamu pakai—meskipun
+        diperbesar, tetap tajam karena dihitung secara matematis, bukan gambar.
+        raster.
+      </p>
+    </div>
+    <div class="item">
+      <button class="accordion-btn">
+        2. Keunggulan menggunakan SVG
+        <span>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-6"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4.5 12h15"
+            />
+
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M12 4.5v15"
+              class="vertical-line"
+            />
+          </svg>
+        </span>
+      </button>
+      <p>
+        SVG punya banyak keunggulan. Icon tetap tajam di semua ukuran, bisa
+        diubah warna dengan CSS (stroke="currentColor"), dan bisa dianimasikan
+        seperti yang kamu lakukan saat garis vertikal menghilang. Selain itu,
+        SVG bisa langsung ditulis di HTML sehingga lebih mudah dikontrol tanpa
+        perlu file gambar terpisah.
+      </p>
+    </div>
+    <div class="item">
+      <button class="accordion-btn">
+        3. Kode SVG yang perlu dipahami
+        <span>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-6"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4.5 12h15"
+            />
+
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M12 4.5v15"
+              class="vertical-line"
+            />
+          </svg>
+        </span>
+      </button>
+      <p>
+        Ada beberapa bagian penting dalam SVG yang sering digunakan. viewBox
+        menentukan area kerja dan sistem koordinat SVG. Tag &lt;path&gt;
+        digunakan untuk menggambar bentuk, biasanya dengan atribut d yang berisi
+        perintah seperti M (move), L (line), H (horizontal), dan V (vertical).
+        Atribut fill digunakan untuk warna isi, sedangkan stroke untuk warna
+        garis. stroke-width mengatur ketebalan garis, dan transform bisa
+        digunakan untuk rotasi atau skala. Memahami bagian ini sudah cukup untuk
+        mengontrol dan memodifikasi sebagian besar SVG.
+      </p>
+    </div>
+  </body>
+</html>
